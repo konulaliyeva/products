@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: 3
+      author: dev
+      changes:
+        - createSequence:
+            sequenceName: product_id_seq
+        - addDefaultValue:
+            tableName: products
+            columnName: id
+            defaultValueSequenceNext: product_id_seq

@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2
+      author: dev
+      changes:
+        - addPrimaryKey:
+            tableName: products
+            columnNames: id
+            constraintName: pk_products

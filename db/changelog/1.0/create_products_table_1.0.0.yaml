@@ -1,0 +1,23 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: dev
+      changes:
+        - createTable:
+            tableName: products
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+              - column:
+                  name: name
+                  type: varchar(64)
+              - column:
+                  name: quantity
+                  type: bigint
+              - column:
+                  name: price
+                  type: double
+              - column:
+                  name: created_date
+                  type: date
